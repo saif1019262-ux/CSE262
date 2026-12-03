@@ -12,11 +12,9 @@ int main(){
     for(int i=0;i<m;i++) scanf("%d",&brr[i]);
     printf("merge array is : ");
     int mrr[n+m];
-    for(int i=0;i<n;i++) {
-       mrr[i]=arr[i];
-    }
-    for(int i=n,j=0;i<n+m;i++,j++) {
-       mrr[i]=brr[j];
+    for(int i=0;i<n+m;i++) {
+       if(i<n) mrr[i]=arr[i];
+       else mrr[i]=brr[i-n]; 
     }
     for(int i=0;i<n+m;i++) printf("%d ",mrr[i]);
     return 0;
